@@ -13,8 +13,9 @@ More papers are available on [Google Scholar](https://scholar.google.com/citatio
 - **Xiaobo Zhou**, Shuxin Ge, Jiancheng Chi, Tie Qiu. Industrial Edge Computing: Architecture, Optimization and Applications, 2024, Springer
 
 # 📃 期刊论文 Journal Articles
+- Mengzhen Li, **Xiaobo Zhou**, Tie Qiu, Chaoming Quan. Communication-Efficient Multi-Vehicle Collaborative Perception With Proactive Feature Querying, IEEE Transactions on Intelligent Transportation Systems (TITS), 2026, to appear.
 - Jiaxin Zeng, **Xiaobo Zhou**, Keqiu Li. Fairness-aware Multicategory 360◦ Video Streaming in Cloud-Edge Collaboration Networks, IEEE Transactions on Multimedia (TMM), 2026, 28: 1314-1328. (CCF A)
-- Weixu Wang, **Xiaobo Zhou**, Tie Qiu, Lei Wang. MAGE: Multi-periodic Adaptive Graph Evolution Guided Anomaly Detection in Industrial IoT, IEEE Transactions on Industrial Informatics, 2025, 21(8): 6126-6136. (SCI一区)
+- Weixu Wang, **Xiaobo Zhou**, Tie Qiu, Lei Wang. MAGE: Multi-periodic Adaptive Graph Evolution Guided Anomaly Detection in Industrial IoT, IEEE Transactions on Industrial Informatics (TII), 2025, 21(8): 6126-6136. (SCI一区)
 - Jiaxin Zeng, **Xiaobo Zhou**, Keqiu Li. Resource-efficient Joint Service Caching and Workload Scheduling in Ultra-dense MEC Networks: An Online Approach, IEEE Transactions on Network and Service Management (TNSM), 2025, 22(2): 1788-1800. (SCI二区)
 - Shuxin Ge, **Xiaobo Zhou**, Tie Qiu. R2Pricing: A MARL-based Pricing Strategy to Maximize Revenue in MoD Systems with Ridesharing and Repositioning, IEEE Transactions on Mobile Computing (TMC), 2025, 24(5): 3552-3566. (CCF A)
 - **Xiaobo Zhou**, Shuxin Ge, Tie Qiu, Xingwei Wang. Preference-aware Vehicle Repositioning Recommendation for MoD Systems: A Coulomb Force Directed Perspective, IEEE Transactions on Mobile Computing (TMC), 2025, 24(4): 2847-2860. (CCF A)
@@ -46,6 +47,9 @@ More papers are available on [Google Scholar](https://scholar.google.com/citatio
 <span class='anchor' id='Conference'></span>
 
 # 📜 会议论文 Conference Proceedings
+- Weixu Wang, **Xiaobo Zhou**, Xin Qiao, Tie Qiu, Yuto LIM. CoRE: Learning to Retrieve Context-Compatible Normal References for Multivariate Time Series Anomaly Detection, The 41st Annual AAAI Conference on Artificial Intelligence (AAAI), Feburary 16-23, 2027, Montreal, Canada. (CCF A)
+- Wenkai Hu, **Xiaobo Zhou**, TianyuHong, Mengzhen Li, Zhihui Ke, Tie Qiu. CoGS: Weakly Supervised Collaborative Semantic Occupancy Prediction with Communication-Efficient 3D Gaussian Sharing, The 41st Annual AAAI Conference on Artificial Intelligence (AAAI), Feburary 16-23, 2027, Montreal, Canada. (CCF A)
+- Zhihui Ke, Yuyang Liu, **Xiaobo Zhou**, Tie Qiu. DLGStream: Dynamic Language-Embedded Gaussian Splatting for Open-Vocabulary Enabled Free-Viewpoint Video Streaming, The 19th European Conference on Computer Vision (ECCV), September 8 – 12th, 2026, Malmö, Sweden. (CCF B)
 - Weixu Wang, **Xiaobo Zhou**, Xin Qiao, Lei Wang, Tie Qiu. CometNet: Contextual Motif-guided Long-term Time Series Forecasting，The 40th Annual AAAI Conference on Artificial Intelligence (AAAI), January 20-27, 2026, Singapore. (CCF A)
 - Zhihui Ke, Yuyang Liu, **Xiaobo Zhou**, Tie Qiu. StreamSTGS: Streaming Spatial and Temporal Gaussian Grids for Real-Time Free-Viewpoint Video，The 40th Annual AAAI Conference on Artificial Intelligence (AAAI), January 20-27, 2026, Singapore. (CCF A)
 - Tianyu Hong, **Xiaobo Zhou**, Wenkai Hu, Qi Xie, Zhihui Ke, Tie Qiu. Communication-Efficient Multi-Vehicle Collaborative Semantic Segmentation via Sparse 3D Gaussian Sharing, IEEE International Conference on Computer Vision (ICCV), October 19 – 23th, 2025, Honolulu, Hawaii, USA. (CCF A)
